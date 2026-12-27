@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="zh">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KEEBKIT 键盘工坊</title>
+<link rel="stylesheet" href="./src/style.css">
+</head>
+<body>
+<header>
+  <h1>KEEBKIT</h1>
+  <nav id="views" aria-label="视图">
+    <button data-view="draw" aria-pressed="true">绘制</button><button data-view="feel">手感</button><button data-view="view3d">3D</button><button data-view="make">制作</button>
+  </nav>
+  <div class="file">
+    <button id="undo" title="撤销 Ctrl+Z">撤销</button><button id="redo" title="重做 Ctrl+Shift+Z">重做</button>
+    <button id="open">打开</button><button id="save">保存</button><input id="file" type="file" accept=".json" hidden>
+  </div>
+</header>
+<main>
+  <section id="draw" class="view">
+    <div id="tools" role="toolbar" aria-label="绘制工具"></div>
+    <div id="stage"><canvas id="cv" tabindex="0" aria-label="键盘画布"></canvas></div>
+    <footer id="status" aria-live="polite"></footer>
+  </section>
+  <section id="feel" class="view" hidden></section>
+  <section id="view3d" class="view" hidden><div id="gl"></div><div id="glbar"></div></section>
+  <section id="make" class="view" hidden></section>
+  <aside id="side"></aside>
+</main>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>

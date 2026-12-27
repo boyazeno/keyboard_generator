@@ -1,0 +1,22 @@
+{
+  "name": "keebkit",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build && cp dist/index.html KEEBKIT.html",
+    "test": "node --test tests/"
+  },
+  "dependencies": {
+    "fflate": "^0.8.4",
+    "manifold-3d": "^4.0.0",
+    "three": "^0.188.0"
+  },
+  "devDependencies": {
+    "avr8js": "^0.21.2",
+    "playwright-core": "^1.66.1",
+    "vite": "^8.4.6",
+    "vite-plugin-singlefile": "^2.3.4"
+  }
+}
